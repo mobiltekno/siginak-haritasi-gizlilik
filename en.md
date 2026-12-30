@@ -7,7 +7,7 @@ lang: en
 
 [Türkçe](./)
 
-Last updated: 29 December 2026
+Last updated: 31 December 2026
 
 This policy covers the Sığınak Haritası Android app, developed by Sesbih. The app has no accounts. We run no server of our own; your location and emergency contacts are never sent to us.
 
@@ -30,8 +30,10 @@ Emergency calls and messages open in your phone's own apps. The message draft co
 | --- | --- | --- |
 | [OpenFreeMap](https://openfreemap.org/privacy/) | Online map and connection check | IP address, map area requested, time of request, app and device information |
 | [Google AdMob](https://policies.google.com/technologies/partner-sites) | Optional rewarded ads | IP address and the approximate location derived from it, advertising ID and other device identifiers, ad interactions, performance and crash data |
-| [RevenueCat](https://www.revenuecat.com/privacy-policy) | Verifying and restoring the Pro purchase | Randomly generated customer ID, purchase history, device and app information, country derived from IP address |
+| [RevenueCat](https://www.revenuecat.com/privacy-policy) | Showing the Pro price, verifying and restoring Pro access | Randomly generated customer ID, purchase history, device and app information, country derived from IP address |
 | [Google Play](https://policies.google.com/privacy) | Payment | Your payment details; we never see them |
+
+The app first connects to RevenueCat when you open the Pro screen, and a random customer ID is created even if you buy nothing. The ID is shown on the Pro screen as your user number. If you send it to us, we use it to grant you Pro manually or to find your record.
 
 Your exact GPS coordinates are not sent to these services. With the online map, the requested area can indicate your surroundings.
 
@@ -46,7 +48,7 @@ You can reset or delete your advertising ID in the privacy section of Android se
 ## Retention and deletion
 
 - Information on your phone stays until you delete it or uninstall the app.
-- The purchase record is kept at RevenueCat so your purchase can be restored. To have it deleted, email us with your Google Play order number. You may need to restore Pro afterwards.
+- Your customer ID and any purchase record are kept at RevenueCat so your Pro access can be restored. To have them deleted, email us with the user number on the Pro screen or your Google Play order number. You may need to restore Pro afterwards.
 - Google and OpenFreeMap apply their own retention periods; see the links above.
 
 ## Security
