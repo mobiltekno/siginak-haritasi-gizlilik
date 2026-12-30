@@ -7,7 +7,7 @@ lang: tr
 
 [English version](en.html)
 
-Son güncelleme: 29 Aralık 2026
+Son güncelleme: 31 Aralık 2026
 
 Bu politika, Sesbih tarafından geliştirilen Sığınak Haritası Android uygulaması için geçerlidir. Uygulamada üyelik yoktur. Bizim bir sunucumuz yoktur; konumun ve acil durum kişilerin bize gönderilmez.
 
@@ -30,8 +30,10 @@ Acil arama ve mesaj, telefonunun kendi uygulamalarında açılır. Mesaj taslağ
 | --- | --- | --- |
 | [OpenFreeMap](https://openfreemap.org/privacy/) | Çevrimiçi harita ve bağlantı sınaması | IP adresi, istenen harita bölgesi, istek zamanı, uygulama ve cihaz bilgisi |
 | [Google AdMob](https://policies.google.com/technologies/partner-sites) | İsteğe bağlı ödüllü reklam | IP adresi ve ondan çıkarılan yaklaşık konum, reklam kimliği ve diğer cihaz kimlikleri, reklamla etkileşim, performans ve çökme bilgisi |
-| [RevenueCat](https://www.revenuecat.com/privacy-policy) | Pro satın alımını doğrulama ve geri yükleme | Rastgele üretilen müşteri numarası, satın alma geçmişi, cihaz ve uygulama bilgisi, IP adresinden çıkarılan ülke |
+| [RevenueCat](https://www.revenuecat.com/privacy-policy) | Pro fiyatını gösterme, Pro hakkını doğrulama ve geri yükleme | Rastgele üretilen müşteri numarası, satın alma geçmişi, cihaz ve uygulama bilgisi, IP adresinden çıkarılan ülke |
 | [Google Play](https://policies.google.com/privacy) | Ödeme | Ödeme bilgilerin; bunları biz görmeyiz |
+
+RevenueCat'e ilk kez Pro ekranını açtığında bağlanılır ve satın alma yapmasan da rastgele bir müşteri numarası oluşturulur. Bu numara Pro ekranında görünür. Bize gönderirsen Pro hakkını elle tanımlamak veya kaydını bulmak için kullanırız.
 
 Tam GPS koordinatın bu hizmetlere gönderilmez. Çevrimiçi haritada istenen bölge, bulunduğun çevreyi gösterebilir.
 
@@ -46,7 +48,7 @@ Reklam kimliğini Android ayarlarının gizlilik bölümünden sıfırlayabilir 
 ## Saklama ve silme
 
 - Telefondaki bilgiler, sen silene ya da uygulamayı kaldırana kadar kalır.
-- Satın alma kaydı, satın alımını geri yükleyebilmek için RevenueCat'te tutulur. Silinmesini istersen Google Play sipariş numaranla bize yaz. Kayıt silinirse Pro'yu geri yüklemek gerekebilir.
+- Müşteri numaran ve varsa satın alma kaydın, Pro hakkını geri yükleyebilmek için RevenueCat'te tutulur. Silinmesini istersen Pro ekranındaki kullanıcı numaranla veya Google Play sipariş numaranla bize yaz. Kayıt silinirse Pro'yu geri yüklemek gerekebilir.
 - Google ve OpenFreeMap kendi saklama sürelerini uygular; ayrıntılar yukarıdaki bağlantılarda.
 
 ## Güvenlik
